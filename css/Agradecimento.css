@@ -3,6 +3,8 @@
   --foreground: #463b31;
   --muted-foreground: #8a7e6f;
   --accent: #d6a353;
+  --primary: #e35336;
+  --primary-foreground: #faf6ee;
 }
 
 * {
@@ -70,4 +72,25 @@ img {
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: 2.25rem;
   color: var(--muted-foreground);
+}
+.card-btn {
+  margin-top: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 10rem;
+  height: 2.5rem;
+  border: none;
+  border-radius: 2px;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font: inherit;
+  font-size: 0.875rem;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.card-btn:hover {
+  opacity: 0.9;
 }

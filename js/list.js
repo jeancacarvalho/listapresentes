@@ -127,7 +127,7 @@
         "</p>" +
         '<a class="card-btn" href="' +
         g.Pagamento +
-        '" target="_blank">Presentear</a>';
+        '">Presentear</a>';
       grade.appendChild(article);
     });
   }
