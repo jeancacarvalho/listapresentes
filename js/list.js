@@ -6,7 +6,6 @@
   var categoria = document.getElementById("f-categoria");
   var faixa = document.getElementById("f-faixa");
   var ordem = document.getElementById("f-ordem");
-  var title = document.title;
   var herodate = document.getElementById("hero-date");
   var heronames = document.getElementById("hero-names");
   var herophotocasal = document.getElementById("hero-photo-casal");
@@ -45,14 +44,12 @@
       //console.log("Dados recebidos da planilha privada:", dados);
 
       // Completa as informação da página
-      title =
-        dados[0][0].Noiva + " & " + dados[0][0].Noivo + " · Lista de Presentes";
       herodate.innerHTML =
         dados[0][0].Dia + " · " + dados[0][0].Mês + " · " + dados[0][0].Ano;
       heronames.innerHTML = dados[0][0].Noiva + " & " + dados[0][0].Noivo;
-      herophotocasal.src = inicioLinkFoto + dados[0][0].Foto;
+      herophotocasal.src = inicioLinkFoto + dados[0][0].FotoInicio;
       herophotocasal.alt = dados[0][0].Noiva + " & " + dados[0][0].Noivo;
-      herotagline.innerHTML = dados[0][0].Mensagem;
+      herotagline.innerHTML = dados[0][0].MensagemInicio;
 
       // Preenche o combo de categorias com os valores distintos
       var seen = {};
