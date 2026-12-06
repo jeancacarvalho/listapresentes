@@ -35,4 +35,7 @@
 
   // Executa a função que conecta na planilha e retorna os dados
   carregarDadosDaPlanilha();
+
+  window.location.replace("https://casamentojessicaelucas.com/");
+  
 })();
